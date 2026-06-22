@@ -1,0 +1,1 @@
+# StrukturData-q1-2501010333-ApolinarisaJackHerment-D
